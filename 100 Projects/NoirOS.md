@@ -48,3 +48,4 @@ OS Android sendiri Sofyan — base PixelExperience, di-rebrand jadi NoirOS, dita
 
 ## Riwayat
 - 2026-11-27: hari pertama NoirOS — spek Assistant v1, audio v1.3 sukses, image v1 selesai, APK tahap 4 + uji perangkat, ZRAM, Zygisk Next, Jago ditunda. Lihat [[400 Daily/Noir 2026-11-27]].
+- 2026-11-28: FLASH v1 BERHASIL + terverifikasi (OrangeFox dulu, system 28/28 chunk; display.id NoirOS-12.1-20261127, APK Assistant jalan, MUSIC Max 15; kosmetik model runtime tetap CPH2015). Boot animation v2 persisten via OrangeFox (md5 `44b34545...`); tombol HP: Vol Down+Power = fastboot, Vol Up+Power = boot normal. Modul Magisk noirbranding v1.0 + noirfreeform v1.0 DIBANGUN, BELUM diinstall (menunggu "boleh" Sofyan). Genshin di A31: bisa tapi tidak nyaman, cloud = jalur mulus. Riset Game Space + floating window selesai; Game Space app belum dibangun. Lihat [[400 Daily/Noir 2026-11-28]].
