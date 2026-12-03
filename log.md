@@ -68,3 +68,15 @@ tags: [log]
 - 2026-10-20 auto | memory→vault mirror updated (konsolidasi harian)
 
 ## 2026-11-05 Hermes STB home server setup | HG680P Armbian 4x Cortex-A53/1.8GB + HDD 500GB HGST di /mnt, static IP 192.168.1.10, Caddy :8080 dari /mnt/www (verified /health ok), eMMC 94%→87% (npm+uv cache & stale venv ke HDD), fstab UUID + linger done — by hermes stb
+
+- 2026-11-24 auto | memory→vault mirror updated (konsolidasi harian)
+
+- 2026-11-25 auto | memory→vault mirror updated (konsolidasi harian)
+
+- 2026-11-26 auto | memory→vault mirror updated (konsolidasi harian)
+
+- 2026-11-27 auto | memory→vault mirror updated (konsolidasi harian)
+
+- 2026-11-30 auto | memory→vault mirror updated (konsolidasi harian)
+
+- 2026-12-01 auto | memory→vault mirror updated (konsolidasi harian)

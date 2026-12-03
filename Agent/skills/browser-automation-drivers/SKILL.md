@@ -163,6 +163,8 @@ present.
 
 ## Pitfalls
 
+- **Hover verification on a moving/animated element:** `locator.hover()` waits for stability and times out on a running marquee. Pause the animation first (`document.querySelectorAll('[class*="track"]').forEach(e => e.style.animationPlayState = 'paused')`), then scroll into view and pick an element whose `getBoundingClientRect()` lies inside the viewport — the first element may be off-screen at x < 0. A CSS rule can be correct while the probe simply never hovered the element.
+- **Computed style alone can miss the actual visual:** for colour changes, take screenshots before/after and count saturated pixels in the cropped element region (`max(r,g,b) - min(r,g,b) > 25`). This proves "original colour restored" even when the logo is mostly monochrome and a vision glance says "still grey".
 - **A too-narrow response filter produces `unknown` for every attempt** and
   reads as "the app is broken". Probe first; log unclassified responses.
 - **`window.XMLHttpRequest = () => {...}` is not a constructor.** Arrow

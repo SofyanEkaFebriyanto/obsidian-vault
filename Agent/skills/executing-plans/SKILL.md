@@ -57,8 +57,10 @@ After all tasks complete and verified:
 
 ## Remember
 - Review plan critically first
-- Follow plan steps exactly
+- Follow plan steps exactly (plan has bite-sized steps)
 - Don't skip verifications
+- **Report the runner's numbers, not the plan's predictions:** if expected 129/129 but the runner prints 128, say 128 and note the discrepancy. Never claim a number that was not actually observed.
+- **Transient asset-fetch build failure:** a rebuild failing at `next/font` on one run can succeed unchanged on the next; retry a small number of times before treating it as a code defect, and name the transient nature in the report.
 - Reference skills when plan says to
 - Stop when blocked, don't guess
 - Never start implementation on main/master branch without explicit user consent

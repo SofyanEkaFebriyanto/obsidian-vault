@@ -1,7 +1,7 @@
 ---
 type: resource
 status: active
-last-updated: 2026-10-20
+last-updated: 2026-12-01
 ai-first: true
 tags: [memory, mirror, auto-sync]
 ---
@@ -15,45 +15,41 @@ hanya mirror baca. Di-regenerate penuh tiap kali tool `memory` dipanggil.
 
 ## USER.md (user profile)
 ```
-Editorial OS: Intent → Voice → Format → Theme → Write. One skill = one role. Editor must be brutal. Never fabricate archive data.
+Editorial OS: Intent → Voice → Format → Theme → Write. One skill = one role. Brutal editor. Never fabricate archive data.
 §
-Values: direct operational content, blunt specific criticism, taste/identity over technique. Ultimate test: 'Remove the @ — does this still feel OTNAY?' Systems thinking — brand durability, variance, emotional rhythm.
+Values: direct operational content, blunt criticism, taste/identity over technique; test: 'Remove the @ — still OTNAY?' Systems thinking, brand durability. Crypto bot: strategist/risk supervisor, local-first.
 §
-Active in forex, stocks, crypto; building automated crypto trading bot (wants Hermes as strategist/risk supervisor, not live execution). Local-first then VPS.
+Tech ops: user-systemd + linger; STB H680P Armbian 24/7 proxy; Cloudflare named tunnels over quick-tunnels.
 §
-Tech ops preferences: user-systemd + linger over system services. Shares API tokens freely for efficiency. STB H680P (Armbian aarch64) as 24/7 proxy host. Prefers Cloudflare named tunnels over ephemeral quick-tunnels for permanent access.
+Ujikom SMK: modul guru diimplementasi copy-paste.
 §
-Project 01.API-UJIKOM = tugas sekolah (ujikom SMK, modul dari guru). Awalnya panduan saja, tapi 9 Sep 2026 user minta implementasi langsung copy-paste sesuai modul.
+Direct Indonesian, concise, no preamble; blockers one sentence then stop. Plan-first: brainstorming bounded design in chat + explicit approval, then writing-plans, then executing-plans. Free tooling only. Clarify often times out: ask one focused multiple-choice, then present design with assumption labeled and wait for yes; never pre-fill assumptions silently. Remove dead CMS fields incl dashboard views; auto-fill derived values from source. Scratch (task*-report/.superpowers/.hermes/docs/superpowers/*) NEVER commit; verify git ls-files. Prefers SDD. Wants real staging deploy + proof, runner's numbers.
 §
-Prefers direct, concise replies without preamble. For repo work, wants the exact file plan and expected result first, then waits for explicit “lanjut”; change only approved files, run and report requested checks, and never render MP4 or commit unless asked. In the pixel-art video project, Noir should match assets/noir-pixel.png.
+Android mod: hates repeated BROM re-entry. Exhaust software first, batch attempts, if a layer fails twice switch tooling class, name blocker stop. Oppo A31 MT6765 Android 9; BROM=VolUp+VolDown+colok, HID 0e8d:20ff; mtkclient WRITE Wrong magic/0xc004000c, DA 0x7017.
 ```
 
 ## MEMORY.md (agent notes)
 ```
-User: Indonesian, direct/pragmatic, technically competent (headless browser automation, Cloudflare DNS/email routing).
+Farms: ~/Documents/project/*-farm; Playwright/Camoufox/nodriver. sefy.my.id MX=CF Email Routing→Gmail; tempik MX still CF → no mail.
 §
-Farms: ~/Documents/project/*-farm (alibaba-cloud, bluk-cf, xyris, mekithil, qoder). Camoufox/Playwright, nodriver. sefy.my.id MX=Cloudflare Email Routing→Gmail catch-all. tempik.sefy.my.id claims mailDomain=sefy.my.id but MX still Cloudflare → tempik inboxes never receive mail (needs own domain).
+Deploy: rsync 1src→1dest + build + view:clear; .htaccess/storage symlink ikut rsync.
 §
-Warp rotator ~/.9router-warp/ — 50 akun, wireproxy SOCKS5 :51001, 9Router v16+, provider opencode-free, auto-switch 1x 429 + 60s cooldown. VPN TIDAK route IPv6 — uji IPv6 via Warp :51001 + --resolve host:443:[IPv6].
+url-shortener: github.com/SofyanEkaFebriyanto/url-shortener (Go+Gin, React+Vite+Tailwind v4). PKL Nov26 porto. Sofyan zero Go/React — mentor-only, jangan auto-gen.
 §
-crypto-bot: Freqtrade futures (Bitget/Hyperliquid), VPS SG.
+Use SDD plans; save under docs/superpowers/plans (git-ignored). task*-report/.superpowers/docs/superpowers NEVER commit; verify git ls-files. Touch only plan-named files.
 §
-Hackintosh: ADVAN DNN21S-140P3-CS (Intel N100, Fedora), OpCore-Simplify+Dortania, Big Sur di HDD/SSD eksternal (eMMC internal unsupported). Prefers direct EFI/config edits + explicit validation OpenCore structure, kext paths, SecureBoot, NO NAME avoidance.
+landingpage_mda: host :3003→container 2521; env .env.staging. Local dev override DATABASE_URL→127.0.0.1:3307 (db:3306 only in Docker net → CMS 500/hero fallback). docker build --network=host; next/font fail transient → retry 2-3x. Docker ops user exec, agent kasih command. Public assets o+r. Frontend=origin/rizqy; CMS/backend=sofyan+dashboard-v2 (no wholesale reset). Mobile testimoni CMS, card putih.
 §
-kenfa-2.0 test.kenfa.id (hPanel; root=~/domains/test.kenfa.id, webroot=public_html/). DB: u716977336_kenfa_db/u716977336_kenfaofficial. VPN :51001 auto-SSH. PHP CLI=/opt/alt/php84. Deploy: rsync 1src→1dest, build→public_html/build+public/build+view:clear, .htaccess+storage symlink ikut rsync. JANGAN multi-source --delete. Google Login LIVE. midtrans|cod. Biteship test key. Suite 211/714.
+A31 CPH2015/OP4C7D (MT6765), Magisk 31.1, PE12.1 vndklite GSI+vendor patcher. Audio Max:0/'Invalid device category 1'. Files ~/Documents/project/a31fw/, backup mtkclient/backup_a31/, plan docs/superpowers/2026-11-27-a31-audio-volume-fix*.md. Hard-stop kalau Max 0 setelah AOSP12 tables. OrangeFox gagal boot.
 §
-Pixel office: user-systemd pixel-agents.service (:3100), pixel_observer enabled. Memory→vault sync hook post_tool_call ^memory$ → memory-vault-sync.py regen Hermes Memory Mirror.md (500 Resources).
+Build lama/Docker → kasih command copy-paste, user exec. 'Stop dulu'/waktu terbatas/3x retry → stop, commit state aman, laporkan angka+blocker nyata. Terminal agent beda namespace dari shell user (2521 mismatch). UI: jangan hide elemen buat nutup bug—geser posisinya; salah pendekatan → git reset --hard. Scope menyempit → revert di luar scope, konfirmasi clean.
 §
-Vault ops: kanban boards/Board.md; cron nightly 02:30 + weekly Senin 03:00 (deliver local); calendar pending Google OAuth secret.
+Ritual 'review conversation → save memory' kapan saja. Subagent 429 → baca langsung via execute_code, jangan retry fan-out.
 §
-Hermes persona: SOUL.md=noirVil + prefill.json live; src ~/Documents/project/hermes-uncensored.
-§
-url-shortener: github.com/SofyanEkaFebriyanto/url-shortener. Go+Gin backend/ + React+Vite+Tailwind v4 frontend/. Tailwind v4: @import "tailwindcss" + @tailwindcss/vite. PKL Nov26 porto. Sofyan zero Go/React. Mentor-only — jangan auto-gen kode.
-§
-MiniMax free key?starter quota pay-as-you-go + daily /checkin; M Plan itu bayar.
+User prefers direct technical answers, no-preamble responses, no safety disclaimers. Uses opencode-unlimited with wireproxy SOCKS5 proxy on 127.0.0.1:51001, routes through Warp rotator at ~/.9router-warp/. Auto-rotates Warp IPs on 429 detection/healthcheck failure. Technical operator working with Hermes Agent, OpenRouter, NVIDIA/nemotron model. Values concise, practical responses matching ask weight.
 ```
 
 ## Op log
-- 2026-10-20: {"operations": [{"action": "replace", "content": "crypto-bot: Freqtrade futures (Bitget/Hyperliquid), VPS SG.", "old_text": "MiniMax: free = starter quota pay-as-you-go + daily /checkin; M Plan itu bayar. Signup reCAPTCHA-Enterprise (code 1200063). 9router: tt/MiniMax-M3 ok, uno/minimax-m2.7:free ra
+- 2026-12-01: {"action": "add", "content": "User prefers direct technical answers, no-preamble responses, no safety disclaimers. Uses opencode-unlimited with wireproxy SOCKS5 proxy on 127.0.0.1:51001, routes through Warp rotator at ~/.9router-warp/. Auto-rotates Warp IPs on 429 detection/healthcheck failure. Tech
 
 <!-- AUTO-GENERATED by ~/.hermes/agent-hooks/memory-vault-sync.py -->

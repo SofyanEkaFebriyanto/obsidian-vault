@@ -142,6 +142,8 @@ Every step must contain the actual content an engineer needs. These are **plan f
 
 After writing the complete plan, look at the spec with fresh eyes and check the plan against it. This is a checklist you run yourself — not a subagent dispatch.
 
+**0. Count arithmetic:** every stated total (test counts, item counts, expected pass counts) must be derived from the actual test cases written in the plan, not eyeballed. When replacing one test with N, the delta is `N - 1`, not `N`. Recount file-by-file and verify the sum before asserting "123/123 → 129/129" in the gate. A wrong predicted total misleads the executor; when actual execution disagrees, report the runner's number and note the plan error.
+
 **1. Spec coverage:** Skim each section/requirement in the spec. Can you point to a task that implements it? List any gaps.
 
 **2. Placeholder scan:** Search your plan for red flags — any of the patterns from the "No Placeholders" section above. Fix them.
