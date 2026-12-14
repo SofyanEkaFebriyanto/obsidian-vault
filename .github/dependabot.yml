@@ -1,0 +1,32 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/Agent/skills/ui-styling/scripts"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+  - package-ecosystem: "pip"
+    directory: "/Agent/skills/ui-styling/scripts/tests"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+  - package-ecosystem: "npm"
+    directory: "/Agent/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+  - package-ecosystem: "pip"
+    directory: "/Agent/sources/codex/ui-styling-f119b06f5f/scripts"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+  - package-ecosystem: "pip"
+    directory: "/Agent/sources/codex/ui-styling-f119b06f5f/scripts/tests"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+  - package-ecosystem: "npm"
+    directory: "/Agent/sources/codex/ui-ux-pro-max-fbf9ec6e55/scripts/tests/fixtures/catalogs"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
